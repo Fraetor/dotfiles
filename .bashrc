@@ -90,12 +90,6 @@ if command -v pixi > /dev/null; then
   eval "$(pixi completion --shell bash)"
 fi
 
-# Use cylc command-line completions. They should be put into place with:
-# $ cylc get-resources cylc-completion.bash ~/.local/share/
-if [ -f "$HOME/.local/share/cylc-completion.bash" ]; then
-  . "$HOME/.local/share/cylc-completion.bash"
-fi
-
 
 # Limit the number of directories in the prompt to stop it growing too long.
 PROMPT_DIRTRIM=3
