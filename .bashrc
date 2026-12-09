@@ -29,8 +29,8 @@ fi
 # See bash(1) for more options.
 HISTCONTROL=ignoreboth
 # For setting history length see HISTSIZE and HISTFILESIZE in bash(1).
-HISTSIZE=1000
-HISTFILESIZE=2000
+HISTSIZE=10000
+HISTFILESIZE=100000
 # Append to the history file, don't overwrite it.
 shopt -s histappend
 
